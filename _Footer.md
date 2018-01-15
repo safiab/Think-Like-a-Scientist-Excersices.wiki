@@ -1,1 +1,1 @@
-Chapter 2 solutions
+Think like a scientist book --https://my.uopeople.edu/pluginfile.php/224411/mod_page/content/6/thinkpython.pdf
